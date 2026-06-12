@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>about</title>
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+    <div class="hero">
+    <nav class="navbar">
+
+    <ul class="navbar-menu">
+	  <li><a href="../index.html">Home</a></li>
+	   <li><a href="about.html">about</a></li>
+	    <li><a href="../servi/service.html">services</a></li>
+		 <li><a href="../corse/course.html">courses</a></li>
+	</ul>
+
+   </nav>
+
+    <h1>Josh university offers difference course</h1>
+ <div class="card_content">
+    <div class="card">
+        <h4>Software development</h4><br>
+        <h5 class="victory">You can major software and become expert<br>
+        in software</h5>
+        <button class="btn">view more</button>
+    </div>
+    <div class="card">
+        <h4>Computer science</h4><br>
+        <h5>Grow in mind with technology and be able to<br>
+        play with computer</h5>
+        <button class="btn">view more</button>
+    </div>
+    <div class="card">
+        <h4>Biomedical science</h4><br>
+        <h5 class="more-content">Come and learn how to treat the <br>
+        patients</h5>
+        <button class="btn">view more</button>
+    </div>
+ </div>
+
+ <div class="photo">
+<img src="photo.jpeg" alt="">
+  <p>We give potential to everyone who is willing to study with us, undergraduate
+    and support student in gaining skilss and experience inorder to help them in near 
+    future. As college we make sure that each and every student is receiving quality education
+and going outside with hope that government will depend on them in different situation.</p>
+</div>
+</div>
+
+<script>
+  const buttons = document.querySelectorAll(".btn");
+
+  buttons.forEach(button => {
+    button.addEventListener("click", function () {
+        const morecontent = this.previousElementSibling;
+
+        if (morecontent.style.display === "block") {
+            morecontent.style.display = "none";
+            this.textContent = "view more";
+        }
+        else {
+            morecontent.style.display = "block";
+            this.textContent = "view less";
+        }
+    });
+  });
+
+  const menu = document.getElementById("mobile-menu");
+const menuLinks = document.querySelector(".navbar-menu");
+
+menu.addEventListener("click", function () {
+    console.log("clicked");
+    menu.classList.toggle("is-active");
+    menuLinks.classList.toggle("active");
+});
+</script>
+</body>
+</html>

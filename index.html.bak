@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+       <title>education</title>
+	   <meta charset="UFT-8">
+	   <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+   <div class="image-container">
+   <img src="pic.jpeg">
+   <nav class="list">
+    <ul>
+	  <li><a href="">home</a></li>
+	   <li><a href="">about us</a></li>
+	    <li><a href="">services</a></li>
+		 <li><a href="">courses</a></li>
+	</ul>
+   </nav>
+   
+   <div class="help">
+     <p>DO YOU NEED ANY HELP?</p>
+     <h1>WELCOME TO OUR UNIVERSITY</h1>
+	 <button>Learn more</button>
+   </div>
+   
+   <div class="hero">
+   <div class="box">Business courses</div>
+   <div class="box">Travel & Tourism</div>
+   <div class="box">Fashion course</div>
+   </div>
+   </div>
+   
+   <div class="abdul">
+      <div class="items">
+	  <img src="koaci.jpeg">
+	  <h2>Telecommunication Management</h2>
+	  <p>booster your<br>communication skills and technology</p>
+	  <button></button>
+	  </div>
+	  
+	    <div class="items">
+	  <img src="pic2.jpeg">
+	  <h2>Human Resource Management</h2>
+	  <p>how to hire people and train them the work</p>
+	  <button>Learn more</button>
+	  </div>
+	  
+	    <div class="items">
+	  <img src="pic3.jpeg">
+	  <h2>Master of Business Administration</h2>
+	  <p>how to improve business on the market<br> and make it stable</p>
+	  <button>Learn more</button>
+	  </div>
+   </div>
+</body>
+</html>

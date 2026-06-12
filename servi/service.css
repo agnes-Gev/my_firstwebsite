@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.navbar-container {
+    font-size: 30px;
+}
+ 
+.navbar {
+    background: #054346;
+    width: 100%;
+}
+
+.navbar-menu {
+    display: flex;
+    list-style: none;
+    text-decoration: none;
+    margin-left: 30%;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    gap: 20px;
+}
+.navbar-menu a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.navbar-menu a:hover {
+    background: #f5f0f0;
+    color: rgb(122, 73, 8);
+}
+
+.abdul {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.items {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 300px;
+}
+
+.items img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.more-content {
+    display: none;
+    margin-top: 10px;
+}
+
+.btn {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: black;
+ 
+}
+
+.bar { 
+    width: 25px;
+    height: 3px;
+    background: #000;
+    margin: 4px 0;
+}
+
+@media screen and (max-width: 768px) {
+
+    .navbar_toggle {
+        display: flex;
+        flex-direction: column;
+        cursor: pointer;
+        position: absolute;
+        top: 15px;
+        right: 20px;
+    }
+
+    .navbar-menu {
+        position: absolute;
+        top: 60px;
+        left: -100%; /* hide menu */
+        width: 20%;
+        height: auto;
+        background: #054749;
+        flex-direction: column;
+        text-align: center;
+        gap: 0;
+        transition: 0.4s ease;
+        opacity: 1;
+        margin-left: 0;
+    }
+
+    .navbar-menu.active {
+        left: 0; /* show menu */
+        z-index: 99;
+        height: 55%;
+        font-size: 1rem;
+    }
+
+    .navbar-menu li {
+        padding: 15px 0;
+    }
+
+    .navbar-menu a {
+        display: block;
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .abdul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .items {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    #mobile-menu.is-active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    #mobile-menu.is-active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    #mobile-menu.is-active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}

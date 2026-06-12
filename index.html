@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+       <title>education</title>
+	   <meta charset="UTF-8">
+	   <link rel="stylesheet" href="style.css">
+	      <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+</head>
+<body> 
+   <div class="image-container">
+   <img src="images/pic.jpeg">
+   <a href="#" id="logo"><i class="fa-solid fa-graduation-cap"></i>education</a>
+
+   <nav class="navbar">
+   <!--hamburger menu-->  
+    <div class="navbar_toggle" id="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+
+    <ul class="navbar-menu">
+	  <li><a href="index.html">Home</a></li>
+	   <li><a href="about us/about.html">About</a></li>
+	    <li><a href="servi/service.html">Services</a></li>
+		 <li><a href="corse/course.html">Courses</a></li>
+	</ul>
+   </div>
+   </nav>
+   
+   <div class="main-container">
+     <p>DO YOU NEED ANY HELP?</p>
+     <h1>WELCOME TO OUR UNIVERSITY</h1>
+	 <button class="card">Learn more</button>
+   </div>
+   
+   <div class="hero">
+   <div class="box">Business courses</div>
+   <div class="box">Travel & Tourism</div>
+   <div class="box">Fashion course</div>
+   </div>
+   
+ 
+
+<script>
+// 🔹 2. NAVBAR TOGGLE (hamburger menu) — SEPARATE
+const menu = document.getElementById("mobile-menu");
+const menuLinks = document.querySelector(".navbar-menu");
+
+menu.addEventListener("click", function () {
+    menu.classList.toggle("is-active");
+    menuLinks.classList.toggle("active");
+});
+</script>
+</body>
+</html>

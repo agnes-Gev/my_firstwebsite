@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>services</title>
+    <link rel="stylesheet" href="service.css">
+</head>
+<body>
+     <div class="navbar-container">
+
+      <!--hamburger menu-->  
+    <div class="navbar_toggle" id="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+    <nav class="navbar">
+
+    <ul class="navbar-menu">
+	  <li><a href="../index.html">Home</a></li><br>
+	   <li><a href="../about us/about.html">About</a></li>
+	    <li><a href="service.html">Services</a></li>
+		 <li><a href="../corse/course.html">Courses</a></li>
+	</ul>
+
+   </nav>
+     </div>
+     
+     <div class="abdul">
+
+  <div class="items">
+    <img src="KOACI.jpeg">
+    <h2>Telecommunication Management</h2>
+
+    <p class="short">Booster your communication skills...</p>
+
+    <div class="more-content">
+      <p>Booster your communication skills and technology in modern networks and systems.</p>
+    </div>
+
+    <button class="btn">Show more</button>
+  </div>
+
+  <div class="items">
+    <img src="pic2.jpeg">
+    <h2>Human Resource Management</h2>
+
+    <p class="short">How to hire people...</p>
+
+    <div class="more-content">
+      <p>Learn how to recruit, train, and manage employees effectively in an organization.</p>
+    </div>
+
+    <button class="btn">Show more</button>
+  </div>
+
+  <div class="items">
+    <img src="pic3.jpeg">
+    <h2>Master of Business Administration</h2>
+
+    <p class="short">Improve business on the market...</p>
+
+    <div class="more-content">
+      <p>Learn how to grow, stabilize, and manage businesses in competitive markets.</p>
+    </div>
+
+    <button class="btn">Show more</button>
+  </div>
+
+</div>
+        <script>
+                // 🔹 1. CARD BUTTONS (Show more / Show less)
+const buttons = document.querySelectorAll(".btn");
+
+buttons.forEach(button => {
+    button.addEventListener("click", function () {
+        const moreContent = this.previousElementSibling;
+
+        if (moreContent.style.display === "block") {
+            moreContent.style.display = "none";
+            this.textContent = "Learn more";
+        } else {
+            moreContent.style.display = "block";
+            this.textContent = "Show less";}
+    });
+});
+
+
+
+// 🔹 2. NAVBAR TOGGLE (hamburger menu) — SEPARATE
+const menu = document.getElementById("mobile-menu");
+const menuLinks = document.querySelector(".navbar-menu");
+
+menu.addEventListener("click", function () {
+    console.log("clicked");
+    menu.classList.toggle("is-active");
+    menuLinks.classList.toggle("active");
+});
+        </script>
+</body>
+</html>
